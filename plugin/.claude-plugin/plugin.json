@@ -1,7 +1,7 @@
 {
   "name": "codehooks",
-  "description": "Develop, deploy, and manage Codehooks.io serverless backends",
-  "version": "1.0.2",
+  "description": "Build, deploy and debug apps, APIs, automations and integrations on Codehooks.io",
+  "version": "1.1.0",
   "author": {
     "name": "Codehooks AS",
     "url": "https://codehooks.io"
@@ -9,5 +9,12 @@
   "homepage": "https://codehooks.io/docs/ai-agent-setup",
   "repository": "https://github.com/RestDB/codehooks-claude-plugin",
   "license": "MIT",
-  "keywords": ["serverless", "backend", "api", "webhooks", "database", "codehooks"]
+  "keywords": [
+    "apps",
+    "api",
+    "automation",
+    "webhooks",
+    "database",
+    "codehooks"
+  ]
 }
