@@ -11,7 +11,7 @@ The plugin tells Claude Code how to work with Codehooks:
 - It deploys with `coho deploy` and checks the result with `coho info --examples`, `coho log` and `coho query`.
 - It asks you to set secrets yourself, so the values stay out of the conversation, and to turn on passkey sign-in (the CLI can't do that yet).
 
-The skill activates when the folder has a Codehooks `config.json` (with `name` and `space`), or when you ask to build something on Codehooks.
+The skill activates in a Codehooks project (a `config.json` with `name` and `space`, and `codehooks-js` in package.json), or when you ask to build something on Codehooks.
 
 If you also want the agent to turn on passkey sign-in or ask you for secrets through a link, add the [Codehooks remote MCP](https://codehooks.io/docs/remote-mcp) next to the plugin.
 
@@ -41,7 +41,7 @@ claude --plugin-dir ./codehooks-claude-plugin/plugin
 
 ### Automatic (existing project)
 
-Open a directory with a Codehooks `config.json` — Claude activates the skill when you ask it to build or change something.
+Open a Codehooks project directory — Claude activates the skill when you ask it to build or change something.
 
 ### Explicit
 
