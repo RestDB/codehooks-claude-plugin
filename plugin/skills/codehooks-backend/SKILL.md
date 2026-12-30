@@ -1,6 +1,6 @@
 ---
 name: codehooks-backend
-description: Build, deploy and debug apps, APIs, automations and integrations on Codehooks.io (API routes, a NoSQL database, key-value store, queues, cron jobs, workflows, webhooks, frontend hosting and passkey sign-in). Use when the project has a config.json with "name" and "space" fields, or when the user wants to build something on Codehooks.
+description: Build, deploy and debug apps, APIs, automations and integrations on Codehooks.io (API routes, a NoSQL database, key-value store, queues, cron jobs, workflows, webhooks, frontend hosting and passkey sign-in). Use when the user wants to build something on Codehooks, or in a Codehooks project (a config.json with "name" and "space" fields and codehooks-js in package.json).
 ---
 
 # Codehooks
@@ -46,7 +46,7 @@ coho describe   # collections, schemas, queues and files that are deployed
 
 1. Write the code from the reference. Put frontend files where the reference's static hosting section says.
 2. Add the dependencies you use to package.json (`coho create` already wrote one with codehooks-js; use `"codehooks-js": "^1.4.18"`, not `"latest"`), and run `npm install`.
-3. Deploy: `coho deploy`.
+3. Deploy: `coho deploy`. Confirm with the user before creating a project or the first deploy to an existing one.
 4. Check it: `coho info --examples` for the URLs and curl examples, `coho log --tail 50` for recent logs (`coho log -f` never exits, so only run it in the background), `coho query <collection>` for data.
 5. Fix what fails and deploy again.
 
